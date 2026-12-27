@@ -1,0 +1,7 @@
+{
+  "id": "neznamy.tab.lmili",
+  "name": "@name@",
+  "version": "@version@",
+  "publisher": "neznamy",
+  "schedulerDelegation": "LMILI_REQUIRED"
+}
